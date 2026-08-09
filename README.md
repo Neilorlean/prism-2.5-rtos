@@ -33,8 +33,8 @@ To achieve industrial-grade reliability, the tasks are pinned to specific CPU co
 
 ## 📁 Repository Structure
 ```text
-├── PRISM25/                 # Main firmware directory
-│   ├── PRISM25.ino          # Main application code (FreeRTOS Tasks)
+├── prism25-rtos/            # Main firmware directory
+│   ├── prism25-rtos.ino     # Main application code (FreeRTOS Tasks)
 │   └── prism_types.h        # Shared structures, enums, and FreeRTOS resources
 ├── README.md                # Project documentation
 └── LICENSE                  # MIT License
