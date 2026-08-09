@@ -1,5 +1,4 @@
 # PRISM 2.5 RTOS
-Particulate Removal &amp; Intelligent System Monitoring (PM2.5) powered by ESP32 and FreeRTOS.
 
 ![Platform](https://img.shields.io/badge/platform-ESP32-orange.svg)
 ![OS](https://img.shields.io/badge/OS-FreeRTOS-green.svg)
